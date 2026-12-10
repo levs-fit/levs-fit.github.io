@@ -1,0 +1,7 @@
+<% for (const item of items) { %>
+<div class="pub" <%= metadataAttrs(item) %>>
+<div class="t"><%- String(item.title).replace(/&lt;(\/?su[bp])&gt;/g, "<$1>") %><% if (item.note) { %> <span class="badge"><%= item.note %></span><% } %></div>
+<% if (item.authors) { %><div class="a"><%= item.authors %></div><% } %>
+<div class="links"><% if (item.journal) { %><em class="j"><%= item.journal %></em> · <% } %><a href="https://arxiv.org/abs/<%= item.arxiv %>">arXiv:<%= item.arxiv %></a><% if (item.doi) { %><a href="https://doi.org/<%= item.doi %>">Journal</a><% } %></div>
+</div>
+<% } %>

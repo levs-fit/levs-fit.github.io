@@ -1,0 +1,5 @@
+<ul class="phd">
+<% for (const item of items) { %>
+<li <%= metadataAttrs(item) %>><span class="pn"><%= item.name %></span><a href="<%= item.inspire %>">INSPIRE</a></li>
+<% } %>
+</ul>

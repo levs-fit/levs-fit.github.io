@@ -1,0 +1,14 @@
+# PhD students. "inspire" can be replaced with the INSPIRE profile URL
+# (https://inspirehep.net/authors/<id>); for now it opens an INSPIRE author search.
+- name: "Luca Ferro"
+  inspire: "https://inspirehep.net/authors/2875098?ui-citation-summary=true&ui-exclude-self-citations=true"
+- name: "Riccardo Pavarani"
+  inspire: "https://inspirehep.net/authors/2964241?ui-citation-summary=true&ui-exclude-self-citations=true"
+- name: "Michela Sestu"
+  inspire: "https://inspirehep.net/authors/2946381?ui-citation-summary=true&ui-exclude-self-citations=true"
+- name: "Matilde Pitzalis"
+  inspire: "https://inspirehep.net/authors?q=Matilde%20Pitzalis"
+- name: "Michele Cau"
+  inspire: "https://inspirehep.net/authors?q=Michele%20Cau"
+- name: "Daniele Caboni"
+  inspire: "https://inspirehep.net/authors?q=Daniele%20Caboni"

@@ -1,0 +1,34 @@
+---
+title: "Neutrino properties"
+description: "Bounds on the neutrino charge radius, millicharge and magnetic moment."
+---
+
+:::: {.result}
+::: {}
+[Phys. Rev. Lett. 135, 231803 (2025) · [arXiv:2504.05272](https://arxiv.org/abs/2504.05272)]{.ref}
+
+## Neutrino charge radius
+
+[The Standard Model tested with neutrinos]{.ref}
+
+::: {.caption}
+Left: 90% CL contours from neutrino-electron scattering data (TEXONO, LSND, LAMPF, CHARM-II, BNL-E734, CCFR), from the combination of the available CEνNS data with νGEN data, and their combination (green contour). The red cross marks the SM value of the neutrino charge radii. Right: the same constraints around the SM prediction at different CLs.
+:::
+:::
+![](/images/Charge_radius_LEvSFit.png){fig-alt="Contours on the neutrino charge radii"}
+::::
+
+:::: {.result}
+::: {}
+[Phys. Rev. D 112, 015007 (2025) · [arXiv:2501.18550](https://arxiv.org/abs/2501.18550)]{.ref}
+
+## Neutrino magnetic moment and millicharge
+
+[Reactor antineutrinos CEνNS on germanium: CONUS+ and TEXONO as a new gateway to SM and BSM physics]{.ref}
+
+::: {.caption}
+Summary of existing 90% CL limits on the neutrino magnetic moment (left) and millicharge (right) from a variety of experiments, divided by flavour component. The best limits are highlighted in orange. Our results for TEXONO and CONUS+ are the green and blue stars.
+:::
+:::
+![](/images/MagneticMoment_Millicharge_LEvSFit.png){fig-alt="Limits on the neutrino magnetic moment and millicharge"}
+::::

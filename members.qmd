@@ -1,0 +1,40 @@
+---
+title: "Members"
+description: "The people behind LEνS-fit."
+listing:
+  - id: summary
+    contents: generated/summary.yml
+    template: _templates/members-summary.ejs
+    sort: false
+  - id: members
+    contents: generated/members.yml
+    template: _templates/members.ejs
+    sort: false
+  - id: phd
+    contents: phd_students.yml
+    template: _templates/phd.ejs
+    sort: false
+---
+
+::: {#summary}
+:::
+
+::: {#members}
+:::
+
+:::: {.members-bottom}
+::: {}
+## PhD students
+
+::: {#phd}
+:::
+:::
+
+::: {.contact-card}
+## Get in touch
+
+Questions about our results, requests for data, or ideas for a collaboration: write to the whole group.
+
+[levs-fit@lists.ca.infn.it](mailto:levs-fit@lists.ca.infn.it){.mail-big}
+:::
+::::

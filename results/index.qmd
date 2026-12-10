@@ -1,0 +1,26 @@
+---
+title: "Fit results"
+description: "Up-to-date global fits of CEνNS and neutrino-electron scattering data, including APV and PVES."
+---
+
+Our global fits combine coherent elastic neutrino-nucleus scattering (CEνNS) and neutrino-electron scattering (νES) data with other electroweak probes, such as atomic parity violation (APV) and parity-violating electron scattering (PVES). Choose a topic:
+
+```{=html}
+<div class="cards six">
+  <a class="card-link" href="nuclear-ew.html"><img src="/images/neutron_skin.png" alt=""><div class="body"><h3>Nuclear &amp; electroweak</h3><p>Neutron radius, neutron skin and the weak mixing angle.</p></div></a>
+  <a class="card-link" href="neutrino-properties.html"><img src="/images/WhatsApp-Image-2026-01-20-at-12.01.41.jpeg" alt=""><div class="body"><h3>Neutrino properties</h3><p>Charge radius, millicharge and magnetic moment.</p></div></a>
+  <a class="card-link" href="nsi.html"><img src="/images/Incoherent.png" alt=""><div class="body"><h3>NSI &amp; light mediators</h3><p>Non-standard interactions and new light bosons.</p></div></a>
+  <a class="card-link" href="gallium.html"><img src="/images/WhatsApp-Image-2026-01-20-at-12.05.20.jpeg" alt=""><div class="body"><h3>Gallium anomaly &amp; electron capture</h3><p>Lepton-nucleus factorization, from gallium to <sup>71</sup>Ge and <sup>123</sup>Te.</p></div></a>
+  <a class="card-link" href="sensitivity.html"><img src="/images/Sensitivities.png" alt=""><div class="body"><h3>Sensitivity studies</h3><p>Reach of future CEνNS detectors.</p></div></a>
+  <a class="card-link" href="additional.html"><img src="../images/additional_studies.svg" alt=""><div class="body"><h3>Additional studies</h3><p>Atomic and nuclear effects: CEνAS, the Migdal effect and more.</p></div></a>
+  <a class="card-link card-wide" href="global-fits.html">
+    <div class="body">
+      <span class="wide-kicker">Updated to 10 December 2026</span>
+      <h3>Latest global fits</h3>
+      <p>Our most up-to-date combined fits of all available low-energy data, including results not yet published.</p>
+      <ul class="wide-list"><li>Vector and axial couplings, g<sub>V</sub>–g<sub>A</sub></li><li>Neutrino charge radii</li><li>Weak mixing angle, sin²θ<sub>W</sub></li><li>Neutrino magnetic moment</li><li>Neutrino millicharge</li></ul>
+      <span class="wide-cta">Open the latest fits →</span>
+    </div>
+  </a>
+</div>
+```

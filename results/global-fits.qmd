@@ -1,0 +1,130 @@
+---
+title: "Latest global fits"
+description: "Our most up-to-date combined fits of low-energy neutrino and electroweak data. Some results shown here are not yet published."
+---
+
+::: {.callout-note appearance="simple" icon=false}
+**All plots on this page are updated to 10 December 2026.** They may include results not yet published and may differ from those in our papers. If you use them, please cite this website (see [How to cite](../index.qmd#how-to-cite)).
+:::
+
+:::: {.result}
+::: {}
+## Vector and axial couplings
+
+::: {.param-intro}
+Neutrino-electron scattering probes the vector and axial-vector couplings of the weak neutral current. At tree level the Standard Model gives $g_A^{\nu e} = -1/2$ and $g_V^{\nu e} = -1/2 + 2\sin^2\theta_W \approx -0.04$; in our fit the Standard Model reference values include the full radiative corrections. Fitting both couplings at once tests the structure of the interaction itself, without assuming the Standard Model relations between them.
+:::
+
+::: {.caption}
+1σ allowed regions in the plane of the effective neutrino-electron couplings $g_A^{\nu e}$ and $\tilde g_V^{\nu e}(M_Z)$ from TEXONO, LSND, LAMPF, BNL-E734, CHARM-II and dark matter direct-detection (DMDD) data. The global fit (green) leaves two solutions: one around the Standard Model value (red cross, enlarged in the inset) and a second one marked by the star. The hatched red regions show the projected reach of future DMDD experiments, which could break this degeneracy.
+:::
+
+::: {.fit-values}
+[Global fit, 90% CL]{.fv-title}
+
+$$\tilde g_V^{\nu e}(M_Z) \in [-0.53,\,-0.45]\ \cup\ [-0.08,\,-0.03]$$
+$$g_A^{\nu e} \in [-0.52,\,-0.48]\ \cup\ [-0.13,\,-0.03]$$
+:::
+:::
+![Constraints on the neutrino-electron vector and axial couplings: global fit, individual experiments and future dark matter detectors.](/images/global_gv_ga.png){fig-alt="Allowed regions for the neutrino-electron vector and axial couplings"}
+::::
+
+:::: {.result}
+::: {}
+## Weak mixing angle
+
+::: {.param-intro}
+The weak mixing angle sets the relative strength of the electromagnetic and weak neutral-current interactions. Its value runs with the momentum transfer $Q$: low-energy measurements test this running and are sensitive to new physics, such as light mediators, that would show up only at small $Q$.
+:::
+
+::: {.caption}
+Running of $\sin^2\theta_W$ with the momentum transfer $Q$ in the $\overline{\mathrm{MS}}$ scheme (blue curve; orange points mark particle thresholds), compared with the experimental determinations (black). In red, our determination from all neutrino data with its 1σ uncertainty; the shaded box spans the range of momentum transfer probed by the data.
+:::
+
+::: {.fit-values}
+[Global fit of all neutrino data, 1σ]{.fv-title}
+
+$$\sin^2\theta_W = 0.232 \pm 0.006$$
+:::
+:::
+![Running of the weak mixing angle with the determination from all neutrino data.](/images/global_sin2w_running.png){fig-alt="Running of the weak mixing angle with the neutrino-only determination"}
+::::
+
+::: {.sin2w-table}
+### Low-energy determinations of the weak mixing angle
+
+Values of $\sin^2\theta_W^{\mathrm{low}}$ extracted from each data set, ordered by the typical momentum transfer $Q$. Rows in bold are not neutrino measurements (atomic parity violation and parity-violating electron scattering), shown for comparison.
+
+```{=html}
+<div class="table-scroll">
+<table class="wma">
+<thead><tr><th>Experiment</th><th>Channel</th><th>Target</th><th>Source</th><th>Scale Q [MeV]</th><th>sin²θ<sub>W</sub><sup>low</sup></th></tr></thead>
+<tbody>
+<tr><td data-l="Experiment">P4T (ER)</td><td data-l="Channel">ν–e</td><td data-l="Target">e in Xe</td><td data-l="Source">Solar pp</td><td data-l="Q [MeV]">≲ 1</td><td data-l="sin²θW">&lt; 0.43 (1σ)</td></tr>
+<tr><td data-l="Experiment">LZ (ER)</td><td data-l="Channel">ν–e</td><td data-l="Target">e in Xe</td><td data-l="Source">Solar pp</td><td data-l="Q [MeV]">≲ 1</td><td data-l="sin²θW">0.31<span class="ud"><sup>+0.12</sup><sub>−0.22</sub></span></td></tr>
+<tr><td data-l="Experiment">XnT (ER)</td><td data-l="Channel">ν–e</td><td data-l="Target">e in Xe</td><td data-l="Source">Solar pp</td><td data-l="Q [MeV]">≲ 1</td><td data-l="sin²θW">0.27<span class="ud"><sup>+0.11</sup><sub>−0.18</sub></span></td></tr>
+<tr><td data-l="Experiment">TEXONO</td><td data-l="Channel">ν̄<sub>e</sub>–e</td><td data-l="Target">e in CsI(Tl)</td><td data-l="Source">Reactor ν̄<sub>e</sub></td><td data-l="Q [MeV]">2–3</td><td data-l="sin²θW">0.274<span class="ud"><sup>+0.042</sup><sub>−0.040</sub></span></td></tr>
+<tr class="ew"><td data-l="Experiment">APV (Cs)</td><td data-l="Channel">APV</td><td data-l="Target">Cs atom</td><td data-l="Source">Atomic</td><td data-l="Q [MeV]">2.4</td><td data-l="sin²θW">0.2348 ± 0.0022<sup>d</sup></td></tr>
+<tr><td data-l="Experiment">LAMPF</td><td data-l="Channel">ν<sub>e</sub>–e</td><td data-l="Target">e</td><td data-l="Source">μ-DAR<sup>a</sup></td><td data-l="Q [MeV]">3–7</td><td data-l="sin²θW">0.261 ± 0.061</td></tr>
+<tr><td data-l="Experiment">LSND</td><td data-l="Channel">ν<sub>e</sub>–e</td><td data-l="Target">e</td><td data-l="Source">μ-DAR<sup>a</sup></td><td data-l="Q [MeV]">4–7</td><td data-l="sin²θW">0.265<span class="ud"><sup>+0.053</sup><sub>−0.050</sub></span></td></tr>
+<tr><td data-l="Experiment">CONUS+</td><td data-l="Channel">CEνNS</td><td data-l="Target">Ge</td><td data-l="Source">Reactor ν̄<sub>e</sub></td><td data-l="Q [MeV]">5–20</td><td data-l="sin²θW">0.228<span class="ud"><sup>+0.022</sup><sub>−0.020</sub></span></td></tr>
+<tr><td data-l="Experiment">TEXONO</td><td data-l="Channel">CEνNS</td><td data-l="Target">Ge</td><td data-l="Source">Reactor ν̄<sub>e</sub></td><td data-l="Q [MeV]">5–20</td><td data-l="sin²θW">&lt; 0.31 (1σ)</td></tr>
+<tr><td data-l="Experiment">νGeN</td><td data-l="Channel">CEνNS</td><td data-l="Target">Ge</td><td data-l="Source">Reactor ν̄<sub>e</sub></td><td data-l="Q [MeV]">5–20</td><td data-l="sin²θW">0.33<span class="ud"><sup>+0.15</sup><sub>−0.25</sub></span></td></tr>
+<tr><td data-l="Experiment">BNL-E734</td><td data-l="Channel">ν<sub>μ</sub>–e</td><td data-l="Target">e</td><td data-l="Source">Accelerator</td><td data-l="Q [MeV]">10–40</td><td data-l="sin²θW">0.202<span class="ud"><sup>+0.028</sup><sub>−0.030</sub></span></td></tr>
+<tr><td data-l="Experiment">LZ (NR)</td><td data-l="Channel">CEνNS</td><td data-l="Target">Xe</td><td data-l="Source">Solar <sup>8</sup>B</td><td data-l="Q [MeV]">10–50</td><td data-l="sin²θW">0.16 ± 0.07</td></tr>
+<tr><td data-l="Experiment">XnT (NR)</td><td data-l="Channel">CEνNS</td><td data-l="Target">Xe</td><td data-l="Source">Solar <sup>8</sup>B</td><td data-l="Q [MeV]">10–50</td><td data-l="sin²θW">0.22<span class="ud"><sup>+0.09</sup><sub>−0.11</sub></span></td></tr>
+<tr><td data-l="Experiment">P4T (NR)</td><td data-l="Channel">CEνNS</td><td data-l="Target">Xe</td><td data-l="Source">Solar <sup>8</sup>B</td><td data-l="Q [MeV]">10–50</td><td data-l="sin²θW">0.30<span class="ud"><sup>+0.05</sup><sub>−0.06</sub></span></td></tr>
+<tr><td data-l="Experiment">COHERENT</td><td data-l="Channel">CEνNS</td><td data-l="Target">Ge</td><td data-l="Source">π-DAR<sup>a</sup></td><td data-l="Q [MeV]">20–50</td><td data-l="sin²θW">0.226<span class="ud"><sup>+0.017</sup><sub>−0.016</sub></span></td></tr>
+<tr><td data-l="Experiment">COHERENT</td><td data-l="Channel">CEνNS</td><td data-l="Target">CsI</td><td data-l="Source">π-DAR<sup>a</sup></td><td data-l="Q [MeV]">30–60</td><td data-l="sin²θW">0.230<span class="ud"><sup>+0.027</sup><sub>−0.024</sub></span></td></tr>
+<tr><td data-l="Experiment">COHERENT</td><td data-l="Channel">CEνNS</td><td data-l="Target">Ar</td><td data-l="Source">π-DAR<sup>a</sup></td><td data-l="Q [MeV]">20–100</td><td data-l="sin²θW">0.29 ± 0.06</td></tr>
+<tr><td data-l="Experiment">CHARM-II</td><td data-l="Channel">ν<sub>μ</sub>–e</td><td data-l="Target">e</td><td data-l="Source">Accelerator</td><td data-l="Q [MeV]">140</td><td data-l="sin²θW">0.232 ± 0.008</td></tr>
+<tr class="ew"><td data-l="Experiment">Qweak</td><td data-l="Channel">e–p<sup>b</sup></td><td data-l="Target">p</td><td data-l="Source">e-beam<sup>c</sup></td><td data-l="Q [MeV]">157</td><td data-l="sin²θW">0.238 ± 0.001</td></tr>
+<tr class="ew"><td data-l="Experiment">E158</td><td data-l="Channel">Møller<sup>b</sup></td><td data-l="Target">e</td><td data-l="Source">e-beam<sup>c</sup></td><td data-l="Q [MeV]">161</td><td data-l="sin²θW">0.240 ± 0.001</td></tr>
+</tbody>
+</table>
+</div>
+<p class="table-notes"><sup>a</sup> Decay at rest. <sup>b</sup> Parity-violating channel. <sup>c</sup> Polarized electron beam. <sup>d</sup> Updated value obtained with the PDG convention for the atomic calculation. ER: electron recoil; NR: nuclear recoil; XnT: XENONnT; P4T: PandaX-4T.</p>
+```
+:::
+
+:::: {.result .wide}
+::: {}
+## Neutrino charge radii
+
+::: {.param-intro}
+Neutrinos are electrically neutral, but in the Standard Model they acquire a charge radius through radiative corrections: the only electromagnetic property of neutrinos that is nonzero in the Standard Model, with predicted values of about $-0.83$ and $-0.48 \times 10^{-32}$ cm² for $\nu_e$ and $\nu_\mu$. Reaching this level of precision would test the Standard Model at loop level.
+:::
+
+::: {.caption}
+Allowed regions for the flavour-diagonal neutrino charge radii $\langle r^2_{\nu_e}\rangle$ and $\langle r^2_{\nu_\mu}\rangle$, in units of $10^{-32}$ cm². **Left:** 90% CL regions from CEνNS data (blue), compared with the bounds from $\nu_e$–e scattering (TEXONO, LSND, LAMPF; vertical bands) and from $\nu_\mu$–e scattering (CHARM-II, BNL-E734, CCFR; horizontal bands). CEνNS alone allows additional, disconnected solutions, which the global fit (green) removes. **Right:** zoom on the global fit at 1σ, 2σ and 3σ, with the CEνNS-only contour (blue dashed) and the $\nu_e$–e and $\nu_\mu$–e bounds. The result is compatible with the Standard Model prediction (red cross).
+:::
+
+::: {.fit-values}
+[Global fit, 1σ]{.fv-title}
+
+$$\langle r^2_{\nu_e}\rangle = -0.85^{+1.69}_{-1.63}\times 10^{-32}\ \mathrm{cm}^2$$
+$$\langle r^2_{\nu_\mu}\rangle = -0.25^{+0.54}_{-0.54}\times 10^{-32}\ \mathrm{cm}^2$$
+$$\langle r^2_{\nu_\tau}\rangle = 7.5^{+8.9}_{-12}\times 10^{-32}\ \mathrm{cm}^2$$
+:::
+:::
+::: {.fig-pair}
+![Overview, 90% CL](/images/global_charge_radii.png){fig-alt="Neutrino charge radii allowed regions, overview"}
+
+![Zoom on the global fit](/images/global_charge_radii_zoom.png){fig-alt="Neutrino charge radii global fit, zoom"}
+:::
+::::
+
+:::: {.result .wide}
+::: {}
+## Neutrino magnetic moment and millicharge
+
+::: {.param-intro}
+In the Standard Model extended with neutrino masses the magnetic moment is tiny, about $3\times10^{-19}\,\mu_B$ per eV of neutrino mass, and the electric charge is exactly zero. Both would add to neutrino-electron scattering a contribution that grows at low recoil energy, so a positive signal well above these values would point to new physics, and detectors with low thresholds, at reactors or in dark matter searches, set the strongest limits.
+:::
+
+::: {.caption}
+Summary of current upper limits on the effective neutrino magnetic moment $\mu_\nu$ (left, in Bohr magnetons $\mu_B$) and millicharge $q_\nu$ (right, in units of the elementary charge $e_0$), for electron neutrinos ($\nu_e$), muon neutrinos ($\nu_\mu$) and solar neutrinos ($\nu_s$). Orange marks the strongest limit for $\nu_e$ and $\nu_\mu$. For solar neutrinos, the strongest limits come from electron recoils (ER) in xenon dark matter detectors: XENONnT (XnT), LZ and PandaX-4T (P4T).
+:::
+:::
+![Limits on the neutrino magnetic moment and millicharge by neutrino type.](/images/global_mm_mc.png){fig-alt="Summary of neutrino magnetic moment and millicharge limits"}
+::::

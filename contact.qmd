@@ -1,0 +1,9 @@
+---
+title: "Contact"
+---
+
+Questions, comments or requests about our results and data are welcome. Write to the whole group at
+
+### [levs-fit@lists.ca.infn.it](mailto:levs-fit@lists.ca.infn.it)
+
+To reach a single member, see the [Members](members.qmd) page.

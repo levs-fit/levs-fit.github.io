@@ -1,0 +1,12 @@
+---
+title: "Talks"
+description: "Conference talks and posters by members of the LEνS-fit group, with slides where available."
+listing:
+  id: talks
+  contents: talks.yml
+  template: _templates/talks.ejs
+  sort: false
+---
+
+::: {#talks}
+:::

@@ -1,0 +1,10 @@
+<% let lastYear = null; for (const item of items) { if (item.year !== lastYear) { lastYear = item.year; %>
+<h3 class="pub-year"><%= item.year %></h3>
+<% } %>
+<div class="pub" <%= metadataAttrs(item) %>>
+<div class="t"><%- String(item.title).replace(/&lt;(\/?su[bp])&gt;/g, "<$1>") %><% if (item.note) { %> <span class="badge"><%= item.note %></span><% } %></div>
+<% if (item.authors) { %><div class="a"><%= item.authors %></div><% } %>
+<% if (item.journal) { %><div class="j"><em><%= item.journal %></em></div><% } %>
+<div class="links"><a href="https://arxiv.org/abs/<%= item.arxiv %>">arXiv:<%= item.arxiv %></a><% if (item.doi) { %><a href="https://doi.org/<%= item.doi %>">Journal</a><% } %><a href="https://inspirehep.net/search?p=arxiv:<%= item.arxiv %>">INSPIRE</a></div>
+</div>
+<% } %>

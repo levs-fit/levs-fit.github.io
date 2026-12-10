@@ -1,0 +1,13 @@
+<div class="people">
+<% for (const item of items) { %>
+<article class="person" <%= metadataAttrs(item) %>>
+<img class="photo" src="<%= item.photo %>" alt="Portrait of <%= item.name %>" loading="lazy">
+<div class="info">
+<div class="section-tag"><%= item.section %></div>
+<h3><%= item.name %></h3>
+<div class="role"><%= item.role %></div>
+<div class="links"><a href="<%= item.inspire %>">INSPIRE profile</a><span class="mail"><%= item.email %></span></div>
+</div>
+</article>
+<% } %>
+</div>

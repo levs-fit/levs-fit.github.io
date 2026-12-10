@@ -1,0 +1,19 @@
+---
+title: "NSI & light mediators"
+description: "Neutrino non-standard interactions and light vector and scalar mediators."
+---
+
+:::: {.result}
+::: {}
+[JCAP 05 (2026) 065 · [arXiv:2509.22178](https://arxiv.org/abs/2509.22178)]{.ref}
+
+## Light mediators with dark matter detectors
+
+[When backgrounds become signals: neutrino interactions in xenon-based dark matter detectors]{.ref}
+
+::: {.caption}
+Constraints at 2σ CL on the $L_\mu - L_\tau$ light vector mediator model from electron recoil (ER) and nuclear recoil (NR) solar neutrino data, compared with other experimental constraints and with the region favoured by the latest $(g-2)_\mu$ measurement and the lattice-QCD estimate.
+:::
+:::
+![](/images/zprime_DMdetectors.png){fig-alt="Constraints on the L_mu - L_tau light vector mediator"}
+::::

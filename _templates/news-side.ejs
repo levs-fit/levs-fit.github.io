@@ -1,0 +1,9 @@
+<ol class="side-news">
+<% for (const item of items) { %>
+<li <%= metadataAttrs(item) %>>
+<span class="when"><%= item.when %><% if (item.new) { %> <span class="new-badge">New</span><% } %></span>
+<a href="<%= item.link %>"><%- item.title %></a>
+<% if (item.press) { %><span class="press-count"><%= item.press.length %> press articles</span><% } %>
+</li>
+<% } %>
+</ol>

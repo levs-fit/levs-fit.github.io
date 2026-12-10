@@ -1,0 +1,8 @@
+<ol class="side-talks">
+<% for (const item of items) { %>
+<li <%= metadataAttrs(item) %>>
+<a href="<%= item.url %>"><%- item.title %></a>
+<span class="who"><%= item.speaker %> · <%= item.event %></span>
+</li>
+<% } %>
+</ol>

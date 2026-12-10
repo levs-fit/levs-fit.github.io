@@ -1,0 +1,19 @@
+---
+title: "Sensitivity studies"
+description: "Expected precision of future CEνNS detectors."
+---
+
+:::: {.result}
+::: {}
+[Universe 11, 416 (2025) · [arXiv:2509.04205](https://arxiv.org/abs/2509.04205)]{.ref}
+
+## Weak mixing angle at future COHERENT detectors
+
+[Toward precision physics tests with future COHERENT detectors]{.ref}
+
+::: {.caption}
+Running of the weak mixing angle with the energy scale $Q$ as predicted by the SM (dotted blue curve), with the experimental determinations from APV on caesium, Møller scattering (E158), PVDIS and the proton's weak charge. In purple (magenta) the expected result for the COH-CryoCsI I (COH-CryoCsI II) detector; the darker cyan (azure) point is the COH-Ar-750 detector in the conservative (optimistic) scenario.
+:::
+:::
+![](/images/WeakMixing.png){fig-alt="Expected precision on the weak mixing angle at future COHERENT detectors"}
+::::

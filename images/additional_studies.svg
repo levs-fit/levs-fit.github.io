@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" role="img" aria-labelledby="t">
+  <title id="t">A neutrino scattering coherently on a whole atom: the nucleus surrounded by its electron cloud, with one electron shaken off</title>
+  <defs>
+    <radialGradient id="cloud" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#3f8fad" stop-opacity=".30"/>
+      <stop offset=".65" stop-color="#3f8fad" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#3f8fad" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="p" cx="35%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#7d71c9"/><stop offset="1" stop-color="#45388a"/>
+    </radialGradient>
+    <radialGradient id="n" cx="35%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#5a7fae"/><stop offset="1" stop-color="#16325c"/>
+    </radialGradient>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#16325c"/>
+    </marker>
+    <marker id="arr2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#3f8fad"/>
+    </marker>
+  </defs>
+  <rect width="400" height="250" fill="#ffffff"/>
+  <!-- electron cloud and shells -->
+  <circle cx="215" cy="128" r="98" fill="url(#cloud)"/>
+  <g fill="none" stroke="#3f8fad" stroke-width="1.4" opacity=".75">
+    <ellipse cx="215" cy="128" rx="88" ry="34" transform="rotate(-18 215 128)"/>
+    <ellipse cx="215" cy="128" rx="88" ry="34" transform="rotate(42 215 128)"/>
+    <ellipse cx="215" cy="128" rx="60" ry="24" transform="rotate(100 215 128)"/>
+  </g>
+  <g fill="#3f8fad">
+    <circle cx="136" cy="152" r="5"/>
+    <circle cx="276" cy="186" r="5"/>
+    <circle cx="232" cy="72" r="5"/>
+  </g>
+  <!-- nucleus -->
+  <g stroke="#ffffff" stroke-width="1">
+    <circle cx="207" cy="122" r="9" fill="url(#n)"/>
+    <circle cx="223" cy="121" r="9" fill="url(#p)"/>
+    <circle cx="214" cy="135" r="9" fill="url(#p)"/>
+    <circle cx="200" cy="135" r="9" fill="url(#p)"/>
+    <circle cx="228" cy="135" r="9" fill="url(#n)"/>
+    <circle cx="215" cy="110" r="9" fill="url(#p)"/>
+    <circle cx="215" cy="124" r="9" fill="url(#n)"/>
+  </g>
+  <!-- incoming and outgoing neutrino -->
+  <path d="M18 196 C70 186 110 168 168 140" fill="none" stroke="#16325c" stroke-width="2.4" stroke-dasharray="7 5"/>
+  <path d="M252 116 C300 98 336 70 382 40" fill="none" stroke="#16325c" stroke-width="2.4" stroke-dasharray="7 5" marker-end="url(#arr)"/>
+  <text x="28" y="222" font-family="Georgia, serif" font-style="italic" font-size="26" fill="#16325c">ν</text>
+  <text x="354" y="78" font-family="Georgia, serif" font-style="italic" font-size="26" fill="#16325c">ν</text>
+  <!-- shaken-off electron (Migdal) -->
+  <path d="M290 186 L346 214" stroke="#3f8fad" stroke-width="2" marker-end="url(#arr2)"/>
+  <text x="352" y="228" font-family="Georgia, serif" font-style="italic" font-size="20" fill="#3f8fad">e⁻</text>
+</svg>

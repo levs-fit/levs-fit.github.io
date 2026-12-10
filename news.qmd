@@ -1,0 +1,12 @@
+---
+title: "News"
+description: "Results, publications and press coverage of the LEνS-fit group."
+listing:
+  id: news
+  contents: news.yml
+  template: _templates/news.ejs
+  sort: false
+---
+
+::: {#news}
+:::

@@ -1,0 +1,18 @@
+---
+title: "Papers"
+description: "Publications of the LEνS-fit group, newest first."
+listing:
+  - id: papers
+    contents: papers.yml
+    template: _templates/papers.ejs
+    sort: false
+---
+
+::: {.callout-tip appearance="simple" icon=false}
+**New to CEνNS?** Start with our review: M. Cadeddu, F. Dordei, C. Giunti, *A view of coherent elastic neutrino-nucleus scattering*, [EPL 143, 34001 (2023)](https://arxiv.org/abs/2307.08842).
+:::
+
+Conference talks and posters are on the [Talks](talks.qmd) page.
+
+::: {#papers}
+:::

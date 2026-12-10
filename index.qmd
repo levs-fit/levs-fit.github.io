@@ -1,0 +1,159 @@
+---
+pagetitle: "LEνS-fit – The Low-Energy Neutrino Scattering fit"
+description: "Global fits of CEνNS and neutrino-electron scattering data, with atomic parity violation and parity-violating electron scattering."
+page-layout: full
+listing:
+  - id: recent
+    contents: papers.yml
+    template: _templates/recent.ejs
+    sort: false
+    max-items: 4
+  - id: side-news
+    contents: news.yml
+    template: _templates/news-side.ejs
+    sort: false
+    max-items: 4
+  - id: side-talks
+    contents: talks.yml
+    template: _templates/talks-side.ejs
+    sort: false
+    max-items: 3
+---
+
+```{=html}
+<div class="hero-band">
+<div class="hero">
+  <div>
+    <p class="hero-title">LEνS-fit</p>
+    <p class="tagline">The Low-Energy Neutrino Scattering fit</p>
+    <p class="lead">LEνS-fit combines the low-energy processes in which neutrinos and electrons probe the weak interaction: coherent elastic neutrino-nucleus scattering, neutrino-electron scattering, atomic parity violation and parity-violating electron scattering. From one consistent global fit we provide up-to-date constraints on the weak mixing angle, the neutron distribution of nuclei, neutrino electromagnetic properties and new interactions, with figures and data free to reuse. The site also collects our work on the gallium anomaly and electron capture.</p>
+    <dl class="keywords">
+      <dt>Data</dt><dd>CEνNS · ν–e scattering · Atomic parity violation · Parity-violating electron scattering · Electron capture</dd>
+      <dt>Topics</dt><dd>Weak mixing angle · Neutron radius and neutron skin · Neutrino charge radius · Magnetic moment and millicharge · Non-standard interactions · Light mediators · Gallium anomaly · Sterile neutrinos</dd>
+    </dl>
+    <div class="btn-row">
+      <a class="main" href="results/index.html">Explore the fit results</a>
+      <a class="ghost" href="results/global-fits.html">Latest global fits</a>
+      <a class="ghost" href="data.html">Data releases</a>
+      <a class="ghost" href="#how-to-cite">How to cite</a>
+    </div>
+  </div>
+  <figure class="logo"><img src="images/levs-fit-logo.png" alt="LEνS-fit logo: a magnifying glass over a fit to data points, with the Greek letter nu"></figure>
+</div>
+</div>
+
+<div class="home-grid">
+<div class="home-main">
+
+<div class="section-head"><h2>Highlights</h2><div class="hl-nav"><button type="button" class="hl-btn" data-dir="-1" aria-label="Previous highlight">←</button><span class="hl-count" aria-live="polite">1 / 3</span><button type="button" class="hl-btn" data-dir="1" aria-label="Next highlight">→</button></div></div>
+<div class="hl-track" tabindex="0" aria-label="Highlights">
+  <section class="hl-slide feature">
+    <div>
+      <span class="kicker">Phys. Rev. Lett. 137, 131805 (2026) · Featured in <em>Physics</em></span>
+      <h3>A possible solution to the gallium anomaly</h3>
+      <p>For thirty years, gallium experiments have counted about 20% fewer neutrino captures than predicted. We show that the standard calculation relies on factorizing the lepton wave functions, and that dropping this approximation lowers the predicted cross section enough to relieve the anomaly, without sterile neutrinos.</p>
+      <div class="btn-row"><a class="main" href="results/gallium.html">See the result</a><a class="ghost" href="https://journals.aps.org/prl/abstract/10.1103/5pvf-mcr1">Read the paper</a><a class="ghost" href="news.html">Press coverage (6)</a></div>
+    </div>
+    <figure class="tall"><img src="images/gallium_transition_densities_v2.png" alt="Gamow-Teller transition density profiles"><figcaption>Transition densities used in the analysis: the sign-changing profiles lower the neutrino capture rate while reproducing the measured <sup>71</sup>Ge lifetime.</figcaption></figure>
+  </section>
+  <section class="hl-slide feature">
+    <div>
+      <span class="kicker">October 2026 · arXiv:2610.31254</span>
+      <h3>The weak mixing angle from neutrinos alone</h3>
+      <p class="keynum">sin²θ<sub>W</sub> = 0.232 ± 0.006</p>
+      <p>A combined reanalysis of low-energy CEνNS and neutrino-electron scattering data gives a determination of the weak mixing angle that relies on neutrinos only, independent of atomic parity violation.</p>
+      <div class="btn-row"><a class="main" href="results/nuclear-ew.html">See the result</a><a class="ghost" href="https://arxiv.org/abs/2610.31254">Read the preprint</a></div>
+    </div>
+    <figure class="tall"><img src="/images/weakmixingangle_LEvSFit.png" alt="Running of the weak mixing angle with the LEνS-fit determinations"><figcaption>Running of sin²θ<sub>W</sub> at low energy with our determinations.</figcaption></figure>
+  </section>
+  <section class="hl-slide feature">
+    <div>
+      <span class="kicker">Phys. Rev. Lett. 135, 231803 (2025)</span>
+      <h3>The Standard Model tested with neutrinos</h3>
+      <p>The first global fit of all elastic neutrino-nucleus and neutrino-electron scattering data, testing the Standard Model in a consistent framework. It includes bounds on the neutrino charge radii, the only electromagnetic property of neutrinos that is nonzero in the Standard Model.</p>
+      <div class="btn-row"><a class="main" href="results/neutrino-properties.html">See the result</a><a class="ghost" href="https://journals.aps.org/prl/abstract/10.1103/dplq-dvc8">Read the paper</a></div>
+    </div>
+    <figure class="tall"><img src="/images/Charge_radius_LEvSFit.png" alt="Contours on the neutrino charge radii"><figcaption>Constraints on the neutrino charge radii from CEνNS and ν–e scattering data.</figcaption></figure>
+  </section>
+</div>
+
+<div class="section-head"><h2>Fit results by topic</h2><a href="results/index.html">Overview →</a></div>
+<div class="cards six">
+  <a class="card-link" href="results/nuclear-ew.html"><img src="/images/neutron_skin.png" alt=""><div class="body"><h3>Nuclear &amp; electroweak</h3><p>Neutron radius, neutron skin and the weak mixing angle.</p></div></a>
+  <a class="card-link" href="results/neutrino-properties.html"><img src="/images/WhatsApp-Image-2026-01-20-at-12.01.41.jpeg" alt=""><div class="body"><h3>Neutrino properties</h3><p>Charge radius, millicharge and magnetic moment.</p></div></a>
+  <a class="card-link" href="results/nsi.html"><img src="/images/Incoherent.png" alt=""><div class="body"><h3>NSI &amp; light mediators</h3><p>Non-standard interactions and new light bosons.</p></div></a>
+  <a class="card-link" href="results/gallium.html"><img src="/images/WhatsApp-Image-2026-01-20-at-12.05.20.jpeg" alt=""><div class="body"><h3>Gallium anomaly &amp; electron capture</h3><p>Lepton-nucleus factorization, from gallium to <sup>71</sup>Ge and <sup>123</sup>Te.</p></div></a>
+  <a class="card-link" href="results/sensitivity.html"><img src="/images/Sensitivities.png" alt=""><div class="body"><h3>Sensitivity studies</h3><p>Reach of future CEνNS detectors.</p></div></a>
+  <a class="card-link" href="results/additional.html"><img src="images/additional_studies.svg" alt=""><div class="body"><h3>Additional studies</h3><p>Atomic and nuclear effects: CEνAS, the Migdal effect and more.</p></div></a>
+</div>
+
+
+<div class="section-head"><h2>Recent papers</h2><a href="papers.html">All papers →</a></div>
+<div class="recent">
+```
+
+::: {#recent}
+:::
+
+```{=html}
+</div>
+</div>
+<aside class="home-side">
+<div class="side-block">
+<div class="side-head"><h2>Latest news</h2><a href="news.html">All →</a></div>
+```
+
+::: {#side-news}
+:::
+
+```{=html}
+</div>
+<div class="side-block">
+<div class="side-head"><h2>Recent talks</h2><a href="talks.html">All →</a></div>
+```
+
+::: {#side-talks}
+:::
+
+```{=html}
+</div>
+<div class="side-block cite-box" id="how-to-cite">
+<div class="side-head"><h2>How to cite</h2></div>
+<p>All figures and results on this website are free to use. If you use them, please cite the website:</p>
+<p class="cite-ref">LEνS-fit group (M. Atzori Corona <em>et al.</em>), updated results and plots available at <a href="https://levs-fit.ca.infn.it/">https://levs-fit.ca.infn.it/</a></p>
+<details><summary>BibTeX</summary>
+<pre><code>@misc{LEvSfit,
+  author       = {{LEvS-fit group} and Atzori Corona, M. and
+                  Cadeddu, M. and Cargioli, N. and Dordei, F. and
+                  Giunti, C.},
+  title        = {{LEvS-fit}: the Low-Energy Neutrino Scattering fit},
+  howpublished = {\url{https://levs-fit.ca.infn.it/}},
+  note         = {Updated results and plots},
+  year         = {2026}
+}</code></pre>
+<button type="button" class="copy-bib">Copy BibTeX</button>
+</details>
+</div>
+</aside>
+</div>
+
+<script>
+{
+  const track = document.querySelector('.hl-track');
+  const slides = [...document.querySelectorAll('.hl-slide')];
+  const count = document.querySelector('.hl-count');
+  let idx = 0;
+  const go = (i) => { idx = (i + slides.length) % slides.length; track.scrollTo({ left: slides[idx].offsetLeft - track.offsetLeft, behavior: 'smooth' }); };
+  document.querySelectorAll('.hl-btn').forEach(b => b.addEventListener('click', () => go(idx + Number(b.dataset.dir))));
+  track.addEventListener('keydown', (e) => { if (e.key === 'ArrowRight') { e.preventDefault(); go(idx + 1); } if (e.key === 'ArrowLeft') { e.preventDefault(); go(idx - 1); } });
+  const io = new IntersectionObserver((es) => es.forEach(en => { if (en.isIntersecting && en.intersectionRatio > .6) { idx = slides.indexOf(en.target); count.textContent = (idx + 1) + ' / ' + slides.length; } }), { root: track, threshold: [.6] });
+  slides.forEach(s => io.observe(s));
+  const btn = document.querySelector('.copy-bib');
+  if (btn) btn.addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText(btn.previousElementSibling.textContent); btn.textContent = 'Copied'; }
+    catch (e) { btn.textContent = 'Select the text above to copy'; }
+    setTimeout(() => { btn.textContent = 'Copy BibTeX'; }, 2000);
+  });
+}
+</script>
+```

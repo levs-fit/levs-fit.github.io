@@ -1,0 +1,33 @@
+---
+title: "Additional studies"
+description: "Atomic and nuclear effects in neutrino scattering beyond the standard CEνNS picture."
+---
+
+::: {.insert}
+### In focus: coherent elastic neutrino-atom scattering (CEνAS)
+
+At very low momentum transfer a neutrino no longer resolves the nucleus alone: it scatters coherently on the whole atom. The atomic electrons then screen the weak charge of the nucleus, and the interference between electron and nuclear contributions produces a sharp dip in the recoil spectrum.
+
+We proposed a way to observe it: antineutrinos from a tritium source hitting a superfluid <sup>4</sup>He target, with nuclear recoils read out through helium evaporation. For helium the dip sits near 9 meV. With about 60 g of tritium, 500 kg of helium and five years of data, the effect could be seen at 3σ. The same set-up would measure the weak mixing angle at very low momentum transfer and reach a sensitivity to the neutrino magnetic moment of about 7 × 10<sup>−13</sup> μ<sub>B</sub>.
+
+![Running of $\sin^2\vartheta_W$ with the momentum transfer $q$: the CEνAS projection with 500 g of tritium (purple) would probe the weak mixing angle at momentum transfers of a few keV, far below all existing measurements.](/images/cevas_weak_mixing_angle.png){fig-alt="Weak mixing angle running with CEvAS projection"}
+
+[M. Cadeddu, F. Dordei, C. Giunti, K. A. Kouzakov, E. Picciau, A. I. Studenikin, *Phys. Rev. D* 100, 073014 (2019), [arXiv:1907.03302](https://arxiv.org/abs/1907.03302)]{.ref}
+:::
+
+:::: {.result}
+::: {}
+[Phys. Lett. B 852, 138627 (2024) · [arXiv:2307.12911](https://arxiv.org/abs/2307.12911)]{.ref}
+
+## The Migdal effect in reactor CEνNS
+
+[On the impact of the Migdal effect in reactor CEνNS experiments]{.ref}
+
+::: {.caption}
+A nuclear recoil can shake off atomic electrons, adding an ionization signal on top of the recoil itself. We assess how much this Migdal effect contributes to the event rates of reactor CEνNS experiments with low energy thresholds.
+
+For germanium at a reactor, the CEνNS signal is quenched and falls off steeply below about 0.6 keV<sub>ee</sub>, while the Migdal contribution extends to several keV<sub>ee</sub>, with a step at the opening of the n = 2 shell near 1.2 keV<sub>ee</sub>. Above about 0.5 keV<sub>ee</sub> the Migdal rate exceeds the quenched nuclear-recoil signal.
+:::
+:::
+![Expected differential rate in a germanium detector 10 m from a 3 GW<sub>th</sub> reactor: CEνNS with Lindhard quenching (black) and the Migdal contribution (red, MPA; purple, Ibe et al.), with the n = 2, 3, 4 shell components.](/images/migdal_reactor_ge.png){fig-alt="CEvNS and Migdal differential rates in germanium"}
+::::

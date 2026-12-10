@@ -1,0 +1,52 @@
+---
+title: "Nuclear & electroweak physics"
+description: "Electroweak determinations of the rms neutron radius, the neutron skin and the weak mixing angle."
+---
+
+:::: {.result .text-only}
+::: {}
+[[arXiv:2610.31254](https://arxiv.org/abs/2610.31254)]{.ref}
+
+## Weak mixing angle from neutrinos alone
+
+[A consistent neutrino determination of the low-energy weak mixing angle]{.ref}
+
+::: {.keyfig}
+$\sin^2\theta_W = 0.232 \pm 0.006$
+:::
+
+::: {.caption}
+A combined reanalysis of low-energy CEνNS and neutrino-electron scattering data gives a neutrino-only determination of the weak mixing angle: an independent test of the Standard Model at low momentum transfer, complementary to caesium atomic parity violation.
+:::
+:::
+::::
+
+:::: {.result}
+::: {}
+[Phys. Rev. D 112, 015007 (2025) · [arXiv:2501.18550](https://arxiv.org/abs/2501.18550)]{.ref}
+
+## Weak mixing angle
+
+[Reactor antineutrinos CEνNS on germanium: CONUS+ and TEXONO as a new gateway to SM and BSM physics]{.ref}
+
+::: {.caption}
+Variation of the weak mixing angle, $\sin^2\theta_W$, with the energy scale $Q$ in the low-energy range. The SM prediction is shown as the blue solid curve, together with experimental determinations in black from Møller scattering (E158) [PRL 95, 081601 (2005)], deep inelastic scattering of polarized electrons on deuterons (PVDIS) [Nature 506, 67 (2014)] and the proton's weak charge (Qweak) [Nature 557, 207 (2018)], and in red from our electroweak combined fit [PRD 110, 033005 (2024)]. Our CONUS+ result is shown in blue in the inset, together with our CEνNS-only CsI [EPJC 83, 683 (2023)] and Ar [PRD 102, 015030 (2020)] COHERENT determinations. The green arrow indicates the 1σ upper bound obtained from TEXONO data.
+:::
+:::
+![](/images/weakmixingangle_LEvSFit.png){fig-alt="Running of the weak mixing angle with the LEvS-fit determinations"}
+::::
+
+:::: {.result}
+::: {}
+[Eur. Phys. J. C 83, 683 (2023) · [arXiv:2303.09360](https://arxiv.org/abs/2303.09360)]{.ref}
+
+## The impact of the nuclear neutron structure
+
+[Nuclear neutron radius and weak mixing angle measurements from latest COHERENT CsI and atomic parity violation Cs data]{.ref}
+
+::: {.caption}
+COHERENT CEνNS data versus the number of photoelectrons (PE) and the nuclear kinetic recoil energy ($T_\mathrm{nr}$). The histograms show the theoretical prediction for full coherence (blue dash-dotted line) and the best fit obtained leaving $R_n$ free to vary (red dashed line). The red shaded area is the ±1σ variation of $R_n$.
+:::
+:::
+![](/images/LossOfCoherence.png){fig-alt="COHERENT CsI spectrum with full-coherence prediction and best fit with free neutron radius"}
+::::

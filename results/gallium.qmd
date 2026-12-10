@@ -1,0 +1,89 @@
+---
+title: "Gallium anomaly & electron capture"
+description: "How the lepton wave functions enter nuclear capture processes, from the gallium anomaly to atomic-shell capture ratios."
+---
+
+Our work on the gallium anomaly starts from one question: is it correct to treat the lepton wave functions and the nucleus separately when an electron or a neutrino is captured? Relaxing this factorization changes the predicted neutrino capture rate on gallium, and the same effect can be tested in electron-capture ratios of <sup>71</sup>Ge and <sup>123</sup>Te.
+
+::::: {.result}
+::: {}
+[[arXiv:2612.07488](https://arxiv.org/abs/2612.07488)]{.ref}
+
+## The missing L<sub>3</sub>-shell capture of <sup>123</sup>Te
+
+[Missing L<sub>3</sub>-shell electron capture of <sup>123</sup>Te and the breakdown of lepton-nucleus factorization]{.ref}
+
+::: {.caption}
+The electron capture of <sup>123</sup>Te from the L<sub>3</sub> atomic shell has not been observed. We relate this missing channel to the breakdown of lepton-nucleus factorization, the same mechanism at the heart of our proposed solution to the gallium anomaly.
+
+The figure shows the nuclear transition density: the two single-particle components, π2d<sub>5/2</sub> → ν3s<sub>1/2</sub> (dashed) and π2d<sub>5/2</sub> → ν2d<sub>3/2</sub> (dotted), and their combination $\rho^\mathrm{TD} = c_s\rho_s^\mathrm{TD} + c_d\rho_d^\mathrm{TD}$ (solid). Its sign change inside the nucleus ($r < R$) is what makes the capture rates sensitive to the radial shape of the lepton wave functions.
+:::
+:::
+![Transition density of <sup>123</sup>Te electron capture and its single-particle components.](/images/te123_transition_density.png){fig-alt="Transition density for tellurium-123 electron capture"}
+:::::
+
+:::: {.result}
+::: {}
+[[arXiv:2608.00120](https://arxiv.org/abs/2608.00120)]{.ref}
+
+## Testing factorization in <sup>71</sup>Ge electron capture
+
+[Testing lepton wave function factorization in <sup>71</sup>Ge electron capture]{.ref}
+
+::: {.caption}
+If the gallium anomaly comes from the breakdown of lepton-nucleus factorization, the same effect must show up in how <sup>71</sup>Ge captures electrons from different atomic shells. We predict the L/K, M/L and M/K capture ratios with exact leptonic wave functions and phenomenologically constrained transition densities (red bands), and compare them with sixty years of measurements (black points) and their average (green bands).
+
+The new CONUS+ (2026) measurement (purple) agrees with our prediction, notably for M/L and M/K, where the earlier world average lies lower. Electron-capture ratios thus become a direct laboratory test of the mechanism proposed for the gallium anomaly.
+:::
+:::
+![L/K, M/L and M/K capture ratios of <sup>71</sup>Ge: measurements from 1961 to 2026, experimental average and theoretical prediction.](/images/ge71_capture_ratios.png){fig-alt="Electron capture ratios of germanium-71"}
+::::
+
+:::: {.result}
+::: {}
+[Phys. Rev. Lett. 137, 131805 (2026) · [arXiv:2512.20560](https://arxiv.org/abs/2512.20560) · Featured in [Physics](https://physics.aps.org/articles/v19/s116)]{.ref}
+
+## A possible solution to the gallium anomaly
+
+[Possible solution to the gallium anomaly moving beyond the leptonic wave-function factorization]{.ref}
+
+::: {.caption}
+**Breakdown of factorization.** The standard detailed balance relies on constant lepton wave functions; relaxing this approximation shows that electron capture (EC) and ν-capture probe the nucleus differently, through distinct radial kernels.
+
+**Resolving the anomaly.** We identify physically plausible, sign-changing Gamow–Teller transition densities (see figure) that suppress the ν-capture cross section by about 20% without altering the measured EC rate.
+
+**Implications.** This relieves the tension in source experiments without invoking sterile neutrinos, through a nuclear-physics mechanism that improved calculations can test.
+:::
+:::
+![Gamow–Teller transition densities $\rho_\mathrm{TD}(r)$ (top) and $4\pi r^2\rho_\mathrm{TD}(r)$ (bottom) for the SG, DG, mDG, mTG and 2pF profiles; the vertical line marks $R_\mathrm{box}$. Figure from arXiv:2512.20560v2.](/images/gallium_transition_densities_v2.png){fig-alt="Gamow-Teller transition density profiles"}
+::::
+
+:::: {.result}
+::: {}
+[Phys. Rev. D 113, 033006 (2026) · [arXiv:2507.13103](https://arxiv.org/abs/2507.13103)]{.ref}
+
+## Status of the gallium anomaly
+
+[Reassessing the gallium anomaly using self-consistent electron wave functions]{.ref}
+
+::: {.caption}
+Ratios between the GALLEX, SAGE and BEST measurements and our theoretical estimates of the inverse beta decay event rates in gallium experiments, using the (p,n) (upper panel) or the (<sup>3</sup>He,<sup>3</sup>H) (lower panel) excited-state contribution. The green line and band are the best-fit value of $R$ and its 1σ uncertainty.
+:::
+:::
+![](/images/gallium_anomaly_status.png){fig-alt="Ratios of measured to predicted rates in gallium experiments"}
+::::
+
+:::: {.result}
+::: {}
+[Phys. Rev. D 113, 033006 (2026) · [arXiv:2507.13103](https://arxiv.org/abs/2507.13103) · [Data release](../data.qmd)]{.ref}
+
+## Sterile neutrinos as a solution of the gallium anomaly
+
+[Reassessing the gallium anomaly using self-consistent electron wave functions]{.ref}
+
+::: {.caption}
+2σ allowed regions in the plane of the effective 3+1 active-sterile mixing parameters from the combined analysis of the gallium data, using the (p,n) (red) or the (<sup>3</sup>He,<sup>3</sup>H) (purple) excited-state contribution. Crosses mark the best-fit points. Also shown: the 2σ solar bound $\sin^2 2\vartheta_{ee} \lesssim 0.17$ [PLB 862, 139297 (2025)] (cyan) and the 95% CL KATRIN bound [arXiv:2503.18667] (green).
+:::
+:::
+![](/images/sterile_status_LEvSFit.png){fig-alt="Sterile neutrino allowed regions from gallium data"}
+::::

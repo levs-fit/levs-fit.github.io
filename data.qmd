@@ -1,0 +1,19 @@
+---
+title: "Data releases"
+description: "Numerical data behind our figures, ready to reuse."
+---
+
+:::: {.result}
+::: {}
+[Phys. Rev. D 113, 033006 (2026) · [arXiv:2507.13103](https://arxiv.org/abs/2507.13103)]{.ref}
+
+## Gallium anomaly: sterile neutrino hypothesis
+
+Numerical data underlying Figure 5 of arXiv:2507.13103. They reproduce the 2σ (95.45% CL) exclusion contours in the $(\sin^2 2\theta,\ \Delta m^2)$ plane for the sterile neutrino hypothesis.
+
+The full release is in the ancillary files of the arXiv submission; see the [README](https://arxiv.org/src/2507.13103v4/anc/README.txt) for instructions.
+
+[Go to the data release](https://arxiv.org/abs/2507.13103){.btn .btn-primary}
+:::
+![](/images/sterile_status_LEvSFit.png){fig-alt="Sterile neutrino allowed regions from gallium data"}
+::::

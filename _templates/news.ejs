@@ -1,0 +1,11 @@
+<% for (const item of items) { %>
+<article class="news-item<% if (item.new) { %> is-new<% } %>" <%= metadataAttrs(item) %>>
+<div class="date"><%= item.when %><% if (item.new) { %> <span class="new-badge">New</span><% } %></div>
+<div class="body">
+<h3><%- item.title %></h3>
+<p><%- item.text %></p>
+<% if (item.link) { %><p class="more"><a href="<%= item.link %>">See the result →</a></p><% } %>
+<% if (item.press) { %><ul class="press-list"><% for (const pr of item.press) { %><li><a href="<%= pr.url %>"><%= pr.title %></a> <span>– <%= pr.source %></span></li><% } %></ul><% } %>
+</div>
+</article>
+<% } %>

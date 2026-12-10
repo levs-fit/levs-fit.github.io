@@ -1,0 +1,8 @@
+<% for (const item of items) { %>
+<div class="team-summary" <%= metadataAttrs(item) %>>
+<div><span class="num"><%= item.n_members %></span><span class="lbl">researchers</span></div>
+<div><span class="num"><%= item.n_phd %></span><span class="lbl">PhD students</span></div>
+<div><span class="num"><%= item.n_sections %></span><span class="lbl">INFN sections<br><small><%= item.sections %></small></span></div>
+<div><span class="num"><%= item.n_papers %></span><span class="lbl">papers<br><small><%= item.years %></small></span></div>
+</div>
+<% } %>

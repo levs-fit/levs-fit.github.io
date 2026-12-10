@@ -1,0 +1,67 @@
+project:
+  type: website
+  pre-render: python3 scripts/build_members.py
+  output-dir: _site
+  resources:
+    - images/
+    - CNAME
+
+website:
+  title: "LEνS-fit"
+  description: "The Low-Energy Neutrino Scattering fit: global fits of CEνNS, neutrino-electron scattering, APV and PVES data."
+  site-url: "https://levs-fit.ca.infn.it/"
+  open-graph: true
+  page-navigation: true
+  navbar:
+    pinned: true
+    left:
+      - text: Home
+        href: index.qmd
+      - text: Fit results
+        href: results/index.qmd
+      - text: Data releases
+        href: data.qmd
+      - text: Papers
+        href: papers.qmd
+      - text: Talks
+        href: talks.qmd
+      - text: Members
+        href: members.qmd
+      - text: News
+        href: news.qmd
+    right:
+      - icon: envelope
+        href: contact.qmd
+        aria-label: Contact
+  sidebar:
+    - title: "Fit results"
+      contents:
+        - section: "Fit results"
+          href: results/index.qmd
+          contents:
+            - results/nuclear-ew.qmd
+            - results/neutrino-properties.qmd
+            - results/nsi.qmd
+            - results/sensitivity.qmd
+            - results/gallium.qmd
+            - results/additional.qmd
+            - results/global-fits.qmd
+  page-footer:
+    left: |
+      © 2025–2026 LEνS-fit group · [levs-fit@lists.ca.infn.it](mailto:levs-fit@lists.ca.infn.it)
+    center: |
+      [How to cite](index.qmd#how-to-cite) · [Privacy](images/Privacy_Policy_Web.pdf) · [Note legali](https://www.infn.it/note-legali/)
+    right: |
+      Built with [Quarto](https://quarto.org)
+
+format:
+  html:
+    theme:
+      light: [cosmo, styles.scss]
+    toc: false
+    html-math-method: mathjax
+    link-external-newwindow: true
+    link-external-filter: '^(?:file:|https?://(?:levs-fit\.ca\.infn\.it|localhost|127\.0\.0\.1|[a-z0-9-]+\.github\.io)(?:[:/]|$))'
+    lang: en
+    grid:
+      body-width: 980px
