@@ -120,14 +120,14 @@ listing:
 <div class="side-block cite-box" id="how-to-cite">
 <div class="side-head"><h2>How to cite</h2></div>
 <p>All figures and results on this website are free to use. If you use them, please cite the website:</p>
-<p class="cite-ref">LEνS-fit group (M. Atzori Corona <em>et al.</em>), updated results and plots available at <a href="https://levs-fit.ca.infn.it/">https://levs-fit.ca.infn.it/</a></p>
+<p class="cite-ref">LEνS-fit group (M. Atzori Corona <em>et al.</em>), updated results and plots available at <a href="https://levs-fit.github.io/">https://levs-fit.github.io/</a></p>
 <details><summary>BibTeX</summary>
 <pre><code>@misc{LEvSfit,
   author       = {{LEvS-fit group} and Atzori Corona, M. and
                   Cadeddu, M. and Cargioli, N. and Dordei, F. and
                   Giunti, C.},
   title        = {{LEvS-fit}: the Low-Energy Neutrino Scattering fit},
-  howpublished = {\url{https://levs-fit.ca.infn.it/}},
+  howpublished = {\url{https://levs-fit.github.io/}},
   note         = {Updated results and plots},
   year         = {2026}
 }</code></pre>

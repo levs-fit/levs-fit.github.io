@@ -1,6 +1,6 @@
 # Sito LEνS-fit (Quarto)
 
-Nuova versione del sito https://levs-fit.ca.infn.it/, con tutti i contenuti del sito WordPress/Kubio migrati in file di testo.
+Nuova versione del sito https://levs-fit.github.io/, con tutti i contenuti del sito WordPress/Kubio migrati in file di testo.
 
 ## Vederlo subito
 

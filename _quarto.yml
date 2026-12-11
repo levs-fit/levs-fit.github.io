@@ -9,7 +9,7 @@ project:
 website:
   title: "LEνS-fit"
   description: "The Low-Energy Neutrino Scattering fit: global fits of CEνNS, neutrino-electron scattering, APV and PVES data."
-  site-url: "https://levs-fit.ca.infn.it/"
+  site-url: "https://levs-fit.github.io/"
   open-graph: true
   page-navigation: true
   navbar:
