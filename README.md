@@ -1,10 +1,10 @@
 # Sito LEνS-fit (Quarto)
 
-Nuova versione del sito https://levs-fit.github.io/, con tutti i contenuti del sito WordPress/Kubio migrati in file di testo.
+Nuova versione del sito https://levs-fit.github.io/.
 
-## Vederlo subito
+## Vederlo subito localmente
 
-Apri `_site/index.html` con Firefox. Le immagini vengono ancora caricate dal vecchio sito, quindi serve una connessione.
+Apri `_site/index.html` con un browser.
 
 ## Lavorarci
 
@@ -38,20 +38,12 @@ Apri `_site/index.html` con Firefox. Le immagini vengono ancora caricate dal vec
 
 ## Immagini
 
-Per ora le immagini puntano al vecchio sito. Prima di spegnerlo, esegui una volta:
-
-```
-./scarica_immagini.sh
-```
-
-Lo script le scarica in `images/` e aggiorna i link. Le immagini nuove vanno in `images/` e si richiamano con `/images/nome.png`.
+Le immagini sono in `images/` e si richiamano con `/images/nome.png`.
 
 ## Pubblicare su GitHub Pages
 
-1. Crea un repository (meglio in un'organizzazione GitHub del gruppo, non su un account personale) e carica questa cartella.
-2. Su GitHub: Settings → Pages → Source: **GitHub Actions**.
-3. A ogni push su `main`, il workflow in `.github/workflows/publish.yml` ricostruisce e pubblica il sito.
-4. Per tenere l'indirizzo levs-fit.ca.infn.it: crea un file `CNAME` contenente `levs-fit.ca.infn.it`, inseriscilo anche in Settings → Pages → Custom domain, e chiedi al calcolo INFN un record DNS CNAME verso `<nome-organizzazione>.github.io`.
+1. Su GitHub: Settings → Pages → Source: **GitHub Actions**.
+2. A ogni push su `main`, il workflow in `.github/workflows/publish.yml` ricostruisce e pubblica il sito.
 
 ## Correzioni rispetto al sito attuale
 
@@ -62,12 +54,6 @@ Lo script le scarica in `images/` e aggiorna i link. Le immagini nuove vanno in 
 - Talk di M. Cadeddu al Magnificent CEvNS 2025: indicato come "Valencia (Rio 2025)", ora Rio de Janeiro.
 - Refusi corretti ("ToWard ... detectos", "View moRe", "READM", "highight", "Vorrabbi").
 - Il modulo di contatto, che chiedeva anche il numero di telefono, è sostituito dall'indirizzo della mailing list.
-
-## Da sistemare sul vecchio sito WordPress, intanto
-
-- La pagina "Formalism" (`?page_id=129`) è il modello demo di Kubio ed è pubblica: contiene affiliazioni inventate ("Affiliation with CERN", "Member of APS", "Partnered with IEEE", "Certified by NIST"). Va eliminata o messa in bozza.
-- Sono pubblicati quattro post di prova ("Ciao mondo!", "Hello World 1/2/3"): vanno cancellati.
-- Nell'intestazione delle pagine interne compare "© 2019".
 
 ## Global fit (pagina Latest global fits)
 
