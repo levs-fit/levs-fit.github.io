@@ -10,11 +10,15 @@ permissions:
   pages: write
   id-token: write
 
+# Una sola pubblicazione alla volta: se ne parte una nuova, quella in corso finisce prima.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
 jobs:
-  build-deploy:
+  # 1. Genera il sito con Quarto e prepara il pacchetto da pubblicare
+  build:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
     steps:
       - uses: actions/checkout@v4
       - uses: quarto-dev/quarto-actions/setup@v2
@@ -22,4 +26,14 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
-      - uses: actions/deploy-pages@v4
+
+  # 2. Mette online il pacchetto, solo dopo che il job "build" è finito
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
