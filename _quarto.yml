@@ -4,6 +4,7 @@ project:
   output-dir: _site
   resources:
     - images/
+    - google4490680afa596bf8.html
     - CNAME
 
 website:
