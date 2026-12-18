@@ -1,6 +1,6 @@
 ---
 title: "Members"
-description: "The people behind LEνS-fit."
+description: "The people behind LEvS-fit."
 listing:
   - id: summary
     contents: generated/summary.yml

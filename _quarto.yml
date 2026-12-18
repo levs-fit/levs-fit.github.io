@@ -1,6 +1,7 @@
 project:
   type: website
   pre-render: python3 scripts/build_members.py
+  post-render: python3 scripts/nu_glyph.py
   output-dir: _site
   resources:
     - images/
@@ -8,7 +9,7 @@ project:
     - CNAME
 
 website:
-  title: "LEνS-fit"
+  title: "LEvS-fit"
   description: "The Low-Energy Neutrino Scattering fit: global fits of CEνNS, neutrino-electron scattering, APV and PVES data."
   site-url: "https://levs-fit.github.io/"
   open-graph: true
@@ -49,7 +50,7 @@ website:
             - results/global-fits.qmd
   page-footer:
     left: |
-      © 2025–2026 LEνS-fit group · [levs-fit@lists.ca.infn.it](mailto:levs-fit@lists.ca.infn.it)
+      © 2025–2026 LEvS-fit group · [levs-fit@lists.ca.infn.it](mailto:levs-fit@lists.ca.infn.it)
     center: |
       [How to cite](index.qmd#how-to-cite) · [Privacy](images/Privacy_Policy_Web.pdf) · [Note legali](https://www.infn.it/note-legali/)
     right: |

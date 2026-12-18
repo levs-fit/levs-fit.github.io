@@ -1,4 +1,4 @@
-# Sito LEνS-fit (Quarto)
+# Sito LEvS-fit (Quarto)
 
 Nuova versione del sito https://levs-fit.github.io/.
 
@@ -58,3 +58,7 @@ Le immagini sono in `images/` e si richiamano con `/images/nome.png`.
 ## Global fit (pagina Latest global fits)
 
 I plot originali vanno in `images/global_src/`. Lo script `python3 scripts/watermark_global.py` aggiunge il logo semitrasparente e scrive le versioni finali in `images/`. Per un plot nuovo aggiungi una riga in `SPOTS` nello script con nome del file, posizione (x, y) e larghezza del logo in pixel. Ricorda di aggiornare la data in `results/global-fits.qmd` e in `results/index.qmd`.
+
+## Il nome LEvS-fit
+
+Nei file del sito il nome si scrive sempre **LEvS-fit**, con la *v* latina: è la grafia che i motori di ricerca indicizzano. Dopo ogni `quarto render`, lo script `scripts/nu_glyph.py` fa disegnare quella *v* come una ν corsiva nel colore del logo (stile `.nu` in `styles.scss`). Titoli delle pagine, BibTeX e testi alternativi delle immagini restano con la *v* latina.

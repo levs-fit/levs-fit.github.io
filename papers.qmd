@@ -1,6 +1,6 @@
 ---
 title: "Papers"
-description: "Publications of the LEνS-fit group, newest first."
+description: "Publications of the LEvS-fit group, newest first."
 listing:
   - id: papers
     contents: papers.yml

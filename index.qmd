@@ -1,5 +1,5 @@
 ---
-pagetitle: "LEνS-fit – The Low-Energy Neutrino Scattering fit"
+pagetitle: "The Low-Energy Neutrino Scattering fit"
 description: "Global fits of CEνNS and neutrino-electron scattering data, with atomic parity violation and parity-violating electron scattering."
 page-layout: full
 listing:
@@ -24,9 +24,9 @@ listing:
 <div class="hero-band">
 <div class="hero">
   <div>
-    <p class="hero-title">LEνS-fit</p>
+    <p class="hero-title">LEvS-fit</p>
     <p class="tagline">The Low-Energy Neutrino Scattering fit</p>
-    <p class="lead">LEνS-fit combines the low-energy processes in which neutrinos and electrons probe the weak interaction: coherent elastic neutrino-nucleus scattering, neutrino-electron scattering, atomic parity violation and parity-violating electron scattering. From one consistent global fit we provide up-to-date constraints on the weak mixing angle, the neutron distribution of nuclei, neutrino electromagnetic properties and new interactions, with figures and data free to reuse. The site also collects our work on the gallium anomaly and electron capture.</p>
+    <p class="lead">LEvS-fit combines the low-energy processes in which neutrinos and electrons probe the weak interaction: coherent elastic neutrino-nucleus scattering, neutrino-electron scattering, atomic parity violation and parity-violating electron scattering. From one consistent global fit we provide up-to-date constraints on the weak mixing angle, the neutron distribution of nuclei, neutrino electromagnetic properties and new interactions, with figures and data free to reuse. The site also collects our work on the gallium anomaly and electron capture.</p>
     <dl class="keywords">
       <dt>Data</dt><dd>CEνNS · ν–e scattering · Atomic parity violation · Parity-violating electron scattering · Electron capture</dd>
       <dt>Topics</dt><dd>Weak mixing angle · Neutron radius and neutron skin · Neutrino charge radius · Magnetic moment and millicharge · Non-standard interactions · Light mediators · Gallium anomaly · Sterile neutrinos</dd>
@@ -38,7 +38,7 @@ listing:
       <a class="ghost" href="#how-to-cite">How to cite</a>
     </div>
   </div>
-  <figure class="logo"><img src="images/levs-fit-logo.png" alt="LEνS-fit logo: a magnifying glass over a fit to data points, with the Greek letter nu"></figure>
+  <figure class="logo"><img src="images/levs-fit-logo.png" alt="LEvS-fit logo: a magnifying glass over a fit to data points, with the Greek letter nu"></figure>
 </div>
 </div>
 
@@ -64,7 +64,7 @@ listing:
       <p>A combined reanalysis of low-energy CEνNS and neutrino-electron scattering data gives a determination of the weak mixing angle that relies on neutrinos only, independent of atomic parity violation.</p>
       <div class="btn-row"><a class="main" href="results/nuclear-ew.html">See the result</a><a class="ghost" href="https://arxiv.org/abs/2610.31254">Read the preprint</a></div>
     </div>
-    <figure class="tall"><img src="/images/weakmixingangle_LEvSFit.png" alt="Running of the weak mixing angle with the LEνS-fit determinations"><figcaption>Running of sin²θ<sub>W</sub> at low energy with our determinations.</figcaption></figure>
+    <figure class="tall"><img src="/images/weakmixingangle_LEvSFit.png" alt="Running of the weak mixing angle with the LEvS-fit determinations"><figcaption>Running of sin²θ<sub>W</sub> at low energy with our determinations.</figcaption></figure>
   </section>
   <section class="hl-slide feature">
     <div>
@@ -120,7 +120,7 @@ listing:
 <div class="side-block cite-box" id="how-to-cite">
 <div class="side-head"><h2>How to cite</h2></div>
 <p>All figures and results on this website are free to use. If you use them, please cite the website:</p>
-<p class="cite-ref">LEνS-fit group (M. Atzori Corona <em>et al.</em>), updated results and plots available at <a href="https://levs-fit.github.io/">https://levs-fit.github.io/</a></p>
+<p class="cite-ref">LEvS-fit group (M. Atzori Corona <em>et al.</em>), updated results and plots available at <a href="https://levs-fit.github.io/">https://levs-fit.github.io/</a></p>
 <details><summary>BibTeX</summary>
 <pre><code>@misc{LEvSfit,
   author       = {{LEvS-fit group} and Atzori Corona, M. and

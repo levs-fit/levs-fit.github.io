@@ -1,6 +1,6 @@
 ---
 title: "News"
-description: "Results, publications and press coverage of the LEνS-fit group."
+description: "Results, publications and press coverage of the LEvS-fit group."
 listing:
   id: news
   contents: news.yml

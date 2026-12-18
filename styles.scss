@@ -310,3 +310,8 @@ table.wma tr.ew td { font-weight: 600; background: #f6f8fa; }
 .param-intro { font-size: 1.02rem; color: $ink; margin: .2rem 0 .8rem; padding-bottom: .6rem; border-bottom: 1px solid $rule; }
 .param-intro p { margin: 0; }
 .result.wide .param-intro { max-width: 52rem; }
+
+/* "LEvS-fit": the text keeps a Latin v (for search engines and copy-paste),
+   drawn as a Greek nu like in the logo. Added by scripts/nu_glyph.py. */
+.nu::before { content: "ν"; content: "ν" / ""; font-family: Georgia, "Times New Roman", "DejaVu Serif", serif; font-style: italic; font-weight: 400; color: #3a8aa8; padding: 0 .02em; }
+.nu-v { font-size: 0; }
