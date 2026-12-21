@@ -2,7 +2,7 @@
 <% for (const item of items) { %>
 <li <%= metadataAttrs(item) %>>
 <a href="<%= item.url %>"><%- item.title %></a>
-<span class="who"><%= item.speaker %> · <%= item.event %></span>
+<span class="who"><%= item.speaker %> · <%= item.event %><% if (item.video) { %> · <a class="video-link" href="<%= item.video %>">▶ Video</a><% } %></span>
 </li>
 <% } %>
 </ol>

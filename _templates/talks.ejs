@@ -3,6 +3,6 @@
 <% } %>
 <div class="pub" <%= metadataAttrs(item) %>>
 <div class="t"><a href="<%= item.url %>"><%- String(item.title).replace(/&lt;(\/?su[bp])&gt;/g, "<$1>") %></a></div>
-<div class="a"><%= item.speaker %> · <%= item.event %></div>
+<div class="a"><%= item.speaker %> · <%= item.event %><% if (item.video) { %> · <a class="video-link" href="<%= item.video %>">▶ Video</a><% } %></div>
 </div>
 <% } %>
