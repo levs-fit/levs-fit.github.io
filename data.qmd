@@ -22,7 +22,7 @@ Numerical $\Delta\chi^2$ profiles of the low-energy weak mixing angle $\sin^2\th
 | all CEνNS data | 0.230 ± 0.011 | [`sin2w_CEvNS_dchi2.txt`](data/sin2w-neutrinos/sin2w_CEvNS_dchi2.txt) |
 | all ν data (global fit) | 0.232 ± 0.006 | [`sin2w_global_dchi2.txt`](data/sin2w-neutrinos/sin2w_global_dchi2.txt) |
 
-Each file has two columns: sin²θ~W~^low^ and Δχ². See the [README](data/sin2w-neutrinos/README.txt) for details. If you use these data, please cite arXiv:2610.31254.
+Each file is plain text with two columns, sin²θ~W~^low^ (from 0.15 to 0.30, 101 points) and Δχ² with respect to the best fit; lines starting with `#` are comments. See the [README](data/sin2w-neutrinos/README.txt) for details. If you use these data, please cite arXiv:2610.31254.
 
 The profiles of the individual experiments are available from the authors upon reasonable request: [levs-fit@lists.ca.infn.it](mailto:levs-fit@lists.ca.infn.it).
 
