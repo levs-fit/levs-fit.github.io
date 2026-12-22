@@ -1,6 +1,8 @@
 # LEvS-fit data release: Delta chi^2 profile of sin^2(theta_W) at low energy
 # Dataset: all neutrino data (global fit: nuES + CEvNS)
-# Reference: M. Atzori Corona et al., arXiv:2610.31254
+# If you use these data, please cite:
+#   M. Atzori Corona et al., arXiv:2610.31254
+#   LEvS-fit group (M. Atzori Corona et al.), https://levs-fit.github.io/
 # Website: https://levs-fit.github.io/data.html#sin2w-neutrinos
 # Columns: sin2thetaW_low   DeltaChi2
 0.1500   177.042803

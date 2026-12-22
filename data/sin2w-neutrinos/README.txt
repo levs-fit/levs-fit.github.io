@@ -6,7 +6,10 @@ Reference
   M. Atzori Corona, M. Cadeddu, N. Cargioli, F. Dordei, L. Ferro, C. Giunti,
   R. Pavarani, M. Sestu, "A consistent neutrino determination of the
   low-energy weak mixing angle", arXiv:2610.31254.
-  If you use these data, please cite this paper.
+
+  If you use these data, please cite both this paper and the LEvS-fit website:
+  LEvS-fit group (M. Atzori Corona et al.), updated results and plots
+  available at https://levs-fit.github.io/
 
 Web page
   https://levs-fit.github.io/data.html#sin2w-neutrinos
