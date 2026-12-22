@@ -317,3 +317,8 @@ table.wma tr.ew td { font-weight: 600; background: #f6f8fa; }
 .nu-v { font-size: 0; }
 
 .video-link { font-weight: 600; white-space: nowrap; }
+
+.release-files { margin: -.8rem 0 2.5rem; padding-bottom: 1.5rem; }
+.release-files table { font-size: .95rem; margin: 0 0 1rem; }
+.release-files td:nth-child(2), .release-files th:nth-child(2) { white-space: nowrap; }
+.release-files td:nth-child(3) code { font-size: .85rem; }

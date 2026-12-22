@@ -5,9 +5,36 @@ description: "Numerical data behind our figures, ready to reuse."
 
 :::: {.result}
 ::: {}
+[[arXiv:2610.31254](https://arxiv.org/abs/2610.31254)]{.ref}
+
+## Weak mixing angle from neutrino data {#sin2w-neutrinos}
+
+Numerical $\Delta\chi^2$ profiles of the low-energy weak mixing angle $\sin^2\theta_W^{\rm low}$ from our analysis of the available neutrino datasets, *A consistent neutrino determination of the low-energy weak mixing angle* (arXiv:2610.31254, Table II): the global fit of all neutrino data, and the separate combinations of neutrino-electron scattering ($\nu$ES) and CE$\nu$NS data.
+
+:::
+![Running of the weak mixing angle with the determination from all neutrino data.](/images/global_sin2w_running.png){fig-alt="Running of the weak mixing angle with the neutrino-only determination"}
+::::
+
+::: {.release-files}
+| Data | sin²θ~W~^low^ (1σ) | Δχ² profile |
+|:--|:--:|:--|
+| all ν–e scattering (νES) data | 0.233 ± 0.008 | [`sin2w_nuES_dchi2.txt`](data/sin2w-neutrinos/sin2w_nuES_dchi2.txt) |
+| all CEνNS data | 0.230 ± 0.011 | [`sin2w_CEvNS_dchi2.txt`](data/sin2w-neutrinos/sin2w_CEvNS_dchi2.txt) |
+| all ν data (global fit) | 0.232 ± 0.006 | [`sin2w_global_dchi2.txt`](data/sin2w-neutrinos/sin2w_global_dchi2.txt) |
+
+Each file has two columns: sin²θ~W~^low^ and Δχ². See the [README](data/sin2w-neutrinos/README.txt) for details. If you use these data, please cite arXiv:2610.31254.
+
+The profiles of the individual experiments are available from the authors upon reasonable request: [levs-fit@lists.ca.infn.it](mailto:levs-fit@lists.ca.infn.it).
+
+[Download all files (.zip)](data/sin2w-neutrinos/sin2w-neutrinos.zip){.btn .btn-primary}
+:::
+
+
+:::: {.result}
+::: {}
 [Phys. Rev. D 113, 033006 (2026) · [arXiv:2507.13103](https://arxiv.org/abs/2507.13103)]{.ref}
 
-## Gallium anomaly: sterile neutrino hypothesis
+## Gallium anomaly: sterile neutrino hypothesis {#gallium-sterile}
 
 Numerical data underlying Figure 5 of arXiv:2507.13103. They reproduce the 2σ (95.45% CL) exclusion contours in the $(\sin^2 2\theta,\ \Delta m^2)$ plane for the sterile neutrino hypothesis.
 
