@@ -60,20 +60,20 @@ Values of $\sin^2\theta_W^{\mathrm{low}}$ extracted from each data set, ordered 
 <table class="wma">
 <thead><tr><th>Experiment</th><th>Channel</th><th>Target</th><th>Source</th><th>Scale Q [MeV]</th><th>sin²θ<sub>W</sub><sup>low</sup></th></tr></thead>
 <tbody>
-<tr><td data-l="Experiment">P4T (ER)</td><td data-l="Channel">ν–e</td><td data-l="Target">e in Xe</td><td data-l="Source">Solar pp</td><td data-l="Q [MeV]">≲ 1</td><td data-l="sin²θW">&lt; 0.43 (1σ)</td></tr>
-<tr><td data-l="Experiment">LZ (ER)</td><td data-l="Channel">ν–e</td><td data-l="Target">e in Xe</td><td data-l="Source">Solar pp</td><td data-l="Q [MeV]">≲ 1</td><td data-l="sin²θW">0.31<span class="ud"><sup>+0.12</sup><sub>−0.22</sub></span></td></tr>
-<tr><td data-l="Experiment">XnT (ER)</td><td data-l="Channel">ν–e</td><td data-l="Target">e in Xe</td><td data-l="Source">Solar pp</td><td data-l="Q [MeV]">≲ 1</td><td data-l="sin²θW">0.27<span class="ud"><sup>+0.11</sup><sub>−0.18</sub></span></td></tr>
+<tr><td data-l="Experiment">PandaX-4T (ER)</td><td data-l="Channel">ν–e</td><td data-l="Target">e in Xe</td><td data-l="Source">Solar pp</td><td data-l="Q [MeV]">≲ 1</td><td data-l="sin²θW">&lt; 0.43 (1σ)</td></tr>
+<tr><td data-l="Experiment">LUX-ZEPLIN (ER)</td><td data-l="Channel">ν–e</td><td data-l="Target">e in Xe</td><td data-l="Source">Solar pp</td><td data-l="Q [MeV]">≲ 1</td><td data-l="sin²θW">0.31<span class="ud"><sup>+0.12</sup><sub>−0.22</sub></span></td></tr>
+<tr><td data-l="Experiment">XENONnT (ER)</td><td data-l="Channel">ν–e</td><td data-l="Target">e in Xe</td><td data-l="Source">Solar pp</td><td data-l="Q [MeV]">≲ 1</td><td data-l="sin²θW">0.27<span class="ud"><sup>+0.11</sup><sub>−0.18</sub></span></td></tr>
 <tr><td data-l="Experiment">TEXONO</td><td data-l="Channel">ν̄<sub>e</sub>–e</td><td data-l="Target">e in CsI(Tl)</td><td data-l="Source">Reactor ν̄<sub>e</sub></td><td data-l="Q [MeV]">2–3</td><td data-l="sin²θW">0.274<span class="ud"><sup>+0.042</sup><sub>−0.040</sub></span></td></tr>
 <tr class="ew"><td data-l="Experiment">APV (Cs)</td><td data-l="Channel">APV</td><td data-l="Target">Cs atom</td><td data-l="Source">Atomic</td><td data-l="Q [MeV]">2.4</td><td data-l="sin²θW">0.2348 ± 0.0022<sup>d</sup></td></tr>
 <tr><td data-l="Experiment">LAMPF</td><td data-l="Channel">ν<sub>e</sub>–e</td><td data-l="Target">e</td><td data-l="Source">μ-DAR<sup>a</sup></td><td data-l="Q [MeV]">3–7</td><td data-l="sin²θW">0.261 ± 0.061</td></tr>
 <tr><td data-l="Experiment">LSND</td><td data-l="Channel">ν<sub>e</sub>–e</td><td data-l="Target">e</td><td data-l="Source">μ-DAR<sup>a</sup></td><td data-l="Q [MeV]">4–7</td><td data-l="sin²θW">0.265<span class="ud"><sup>+0.053</sup><sub>−0.050</sub></span></td></tr>
-<tr><td data-l="Experiment">CONUS+</td><td data-l="Channel">CEνNS</td><td data-l="Target">Ge</td><td data-l="Source">Reactor ν̄<sub>e</sub></td><td data-l="Q [MeV]">5–20</td><td data-l="sin²θW">0.228<span class="ud"><sup>+0.022</sup><sub>−0.020</sub></span></td></tr>
+<tr><td data-l="Experiment">CONUS+</td><td data-l="Channel">CEνNS</td><td data-l="Target">Ge</td><td data-l="Source">Reactor ν̄<sub>e</sub></td><td data-l="Q [MeV]">5–20</td><td data-l="sin²θW">0.229<span class="ud"><sup>+0.022</sup><sub>−0.020</sub></span></td></tr>
 <tr><td data-l="Experiment">TEXONO</td><td data-l="Channel">CEνNS</td><td data-l="Target">Ge</td><td data-l="Source">Reactor ν̄<sub>e</sub></td><td data-l="Q [MeV]">5–20</td><td data-l="sin²θW">&lt; 0.31 (1σ)</td></tr>
 <tr><td data-l="Experiment">νGeN</td><td data-l="Channel">CEνNS</td><td data-l="Target">Ge</td><td data-l="Source">Reactor ν̄<sub>e</sub></td><td data-l="Q [MeV]">5–20</td><td data-l="sin²θW">0.33<span class="ud"><sup>+0.15</sup><sub>−0.25</sub></span></td></tr>
 <tr><td data-l="Experiment">BNL-E734</td><td data-l="Channel">ν<sub>μ</sub>–e</td><td data-l="Target">e</td><td data-l="Source">Accelerator</td><td data-l="Q [MeV]">10–40</td><td data-l="sin²θW">0.202<span class="ud"><sup>+0.028</sup><sub>−0.030</sub></span></td></tr>
-<tr><td data-l="Experiment">LZ (NR)</td><td data-l="Channel">CEνNS</td><td data-l="Target">Xe</td><td data-l="Source">Solar <sup>8</sup>B</td><td data-l="Q [MeV]">10–50</td><td data-l="sin²θW">0.16 ± 0.07</td></tr>
-<tr><td data-l="Experiment">XnT (NR)</td><td data-l="Channel">CEνNS</td><td data-l="Target">Xe</td><td data-l="Source">Solar <sup>8</sup>B</td><td data-l="Q [MeV]">10–50</td><td data-l="sin²θW">0.22<span class="ud"><sup>+0.09</sup><sub>−0.11</sub></span></td></tr>
-<tr><td data-l="Experiment">P4T (NR)</td><td data-l="Channel">CEνNS</td><td data-l="Target">Xe</td><td data-l="Source">Solar <sup>8</sup>B</td><td data-l="Q [MeV]">10–50</td><td data-l="sin²θW">0.30<span class="ud"><sup>+0.05</sup><sub>−0.06</sub></span></td></tr>
+<tr><td data-l="Experiment">LUX-ZEPLIN (NR)</td><td data-l="Channel">CEνNS</td><td data-l="Target">Xe</td><td data-l="Source">Solar <sup>8</sup>B</td><td data-l="Q [MeV]">10–50</td><td data-l="sin²θW">0.16 ± 0.07</td></tr>
+<tr><td data-l="Experiment">XENONnT (NR)</td><td data-l="Channel">CEνNS</td><td data-l="Target">Xe</td><td data-l="Source">Solar <sup>8</sup>B</td><td data-l="Q [MeV]">10–50</td><td data-l="sin²θW">0.22<span class="ud"><sup>+0.09</sup><sub>−0.11</sub></span></td></tr>
+<tr><td data-l="Experiment">PandaX-4T (NR)</td><td data-l="Channel">CEνNS</td><td data-l="Target">Xe</td><td data-l="Source">Solar <sup>8</sup>B</td><td data-l="Q [MeV]">10–50</td><td data-l="sin²θW">0.30<span class="ud"><sup>+0.05</sup><sub>−0.06</sub></span></td></tr>
 <tr><td data-l="Experiment">COHERENT</td><td data-l="Channel">CEνNS</td><td data-l="Target">Ge</td><td data-l="Source">π-DAR<sup>a</sup></td><td data-l="Q [MeV]">20–50</td><td data-l="sin²θW">0.226<span class="ud"><sup>+0.017</sup><sub>−0.016</sub></span></td></tr>
 <tr><td data-l="Experiment">COHERENT</td><td data-l="Channel">CEνNS</td><td data-l="Target">CsI</td><td data-l="Source">π-DAR<sup>a</sup></td><td data-l="Q [MeV]">30–60</td><td data-l="sin²θW">0.230<span class="ud"><sup>+0.027</sup><sub>−0.024</sub></span></td></tr>
 <tr><td data-l="Experiment">COHERENT</td><td data-l="Channel">CEνNS</td><td data-l="Target">Ar</td><td data-l="Source">π-DAR<sup>a</sup></td><td data-l="Q [MeV]">20–100</td><td data-l="sin²θW">0.29 ± 0.06</td></tr>
@@ -83,7 +83,7 @@ Values of $\sin^2\theta_W^{\mathrm{low}}$ extracted from each data set, ordered 
 </tbody>
 </table>
 </div>
-<p class="table-notes"><sup>a</sup> Decay at rest. <sup>b</sup> Parity-violating channel. <sup>c</sup> Polarized electron beam. <sup>d</sup> Updated value obtained with the PDG convention for the atomic calculation. ER: electron recoil; NR: nuclear recoil; XnT: XENONnT; P4T: PandaX-4T.</p>
+<p class="table-notes"><sup>a</sup> Decay at rest. <sup>b</sup> Parity-violating channel. <sup>c</sup> Polarized electron beam. <sup>d</sup> Updated value obtained in arXiv:2610.31254 with an updated atomic calculation; it agrees well with the previously reported value. ER: electron recoil; NR: nuclear recoil.</p>
 ```
 :::
 
