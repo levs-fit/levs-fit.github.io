@@ -83,7 +83,7 @@ Values of $\sin^2\theta_W^{\mathrm{low}}$ extracted from each data set, ordered 
 </tbody>
 </table>
 </div>
-<p class="table-notes"><sup>a</sup> Decay at rest. <sup>b</sup> Parity-violating channel. <sup>c</sup> Polarized electron beam. <sup>d</sup> Updated value obtained in arXiv:2610.31254 with an updated atomic calculation; it agrees well with the previously reported value. ER: electron recoil; NR: nuclear recoil.</p>
+<p class="table-notes"><sup>a</sup> Decay at rest. <sup>b</sup> Parity-violating channel. <sup>c</sup> Polarized electron beam. <sup>d</sup> Updated value obtained in arXiv:2610.31254 using the atomic calculation of V. A. Dzuba, J. C. Berengut, V. V. Flambaum and B. Roberts, <a href="https://doi.org/10.1103/PhysRevLett.109.203003">Phys. Rev. Lett. 109, 203003 (2012)</a> [<a href="https://arxiv.org/abs/1207.5864">arXiv:1207.5864</a>], in good agreement with the value reported by the Particle Data Group, S. Navas <em>et al.</em>, <a href="https://doi.org/10.1103/PhysRevD.110.030001">Phys. Rev. D 110, 030001 (2024)</a>. ER: electron recoil; NR: nuclear recoil.</p>
 ```
 :::
 
